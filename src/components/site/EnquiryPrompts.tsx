@@ -99,14 +99,16 @@ export function EnquiryPrompts() {
 
       <div
         className={cn(
-          "fixed bottom-4 right-4 z-30 transition-[opacity,translate] duration-300 sm:bottom-6 sm:right-6",
+          "fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] z-30 transition-[opacity,translate] duration-300 sm:bottom-6 sm:right-6",
           showFloating ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0",
         )}
         aria-hidden={!showFloating}
       >
-        <Button asChild variant="magenta" size="pill" className="h-11 px-5 shadow-glow">
+        <Button asChild variant="magenta" size="pill" className="h-9 gap-1.5 px-3.5 text-xs shadow-glow sm:h-11 sm:gap-2 sm:px-5 sm:text-sm">
           <a href="#quote" tabIndex={showFloating ? undefined : -1} onClick={goToQuote}>
-            <FileText aria-hidden /> {enquiry.quoteCta}
+            <FileText aria-hidden className="size-3.5 sm:size-4" />
+            <span className="sm:hidden" aria-hidden>Quote</span>
+            <span className="sr-only sm:not-sr-only">{enquiry.quoteCta}</span>
           </a>
         </Button>
       </div>

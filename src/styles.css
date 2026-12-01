@@ -489,3 +489,5 @@
   0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
   30% { transform: translateY(-4px); opacity: 1; }
 }
+
+html.helper-dragging, html.helper-dragging * { user-select: none; cursor: grabbing; }

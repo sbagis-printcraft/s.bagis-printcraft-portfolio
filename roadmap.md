@@ -14,5 +14,6 @@
 - [x] Header scroll progress line
 - [x] Rule-based site helper (answers from site content, quote prefill, phone layout checked)
 - [x] QA pass: footer copyright no longer hidden behind floating buttons on phones
+- [ ] Movable helper, compact quote button, 2-column phone footer — built, browser check unfinished
 - [ ] Prefilled WhatsApp message — blocked: needs the owner's business WhatsApp number
 - [ ] Owner review of the preview before publishing
