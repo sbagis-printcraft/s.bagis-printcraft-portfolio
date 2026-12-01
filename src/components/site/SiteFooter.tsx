@@ -48,7 +48,7 @@ export function SiteFooter() {
         </ul>
       </div>
       <div className="relative border-t border-primary-foreground/15 dark:border-border">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 text-sm opacity-80">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 pb-24 pt-5 text-sm sm:pb-5 opacity-80">
           <p>{footer.copyright}</p>
           <Button asChild variant="ghost" size="iconLg" className="hover:bg-primary-foreground/10 hover:text-current">
             <a href="#home" aria-label="Back to top">

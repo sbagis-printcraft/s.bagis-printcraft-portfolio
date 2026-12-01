@@ -12,6 +12,7 @@
 - [x] Delayed enquiry pop-up and floating REQUEST A QUOTE button
 - [x] Pop-up trigger fix (9s or 30% scroll, ?popup=1 test) and site-wide motion
 - [x] Header scroll progress line
-- [ ] Rule-based site helper — deferred (scope)
+- [x] Rule-based site helper (answers from site content, quote prefill, phone layout checked)
+- [x] QA pass: footer copyright no longer hidden behind floating buttons on phones
 - [ ] Prefilled WhatsApp message — blocked: needs the owner's business WhatsApp number
 - [ ] Owner review of the preview before publishing
