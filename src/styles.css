@@ -491,3 +491,63 @@
 }
 
 html.helper-dragging, html.helper-dragging * { user-select: none; cursor: grabbing; }
+
+/* ---------- Seasonal overlay (SeasonalOverlay.tsx; delete this block with it) ---------- */
+:root {
+  --season-flake: oklch(0.72 0.09 255);
+  --season-gold: oklch(0.8 0.11 82);
+}
+.dark {
+  --season-flake: oklch(0.96 0.015 250);
+  --season-gold: oklch(0.86 0.1 85);
+}
+.season-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  contain: strict;
+}
+/* While a season is active, section and footer content sit above the layer, so particles only show behind it. */
+html[data-season] main > section > .relative,
+html[data-season] footer > .relative {
+  z-index: 1;
+}
+.season-p {
+  position: absolute;
+  top: var(--y);
+  display: block;
+  line-height: 0;
+  opacity: calc(var(--o) * 0.5);
+  will-change: transform, opacity;
+}
+.season-flake { color: var(--season-flake); }
+.season-star { color: var(--season-gold); }
+/* Reduced motion: a few static, faint accents only. */
+.season-p:nth-child(n + 7) { display: none; }
+@media (max-width: 639px) {
+  .season-desktop { display: none !important; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .season-p:nth-child(n + 7) { display: block; }
+  .season-flake {
+    top: 0;
+    opacity: var(--o);
+    animation: season-fall var(--dur) linear var(--delay) infinite;
+  }
+  .season-star {
+    opacity: 0;
+    animation: season-twinkle var(--dur) ease-in-out var(--delay) infinite;
+  }
+  @keyframes season-fall {
+    0% { transform: translate3d(0, -6vh, 0) rotate(0deg); }
+    50% { transform: translate3d(var(--sway), 50vh, 0) rotate(160deg); }
+    100% { transform: translate3d(0, 106vh, 0) rotate(320deg); }
+  }
+  @keyframes season-twinkle {
+    0%, 70%, 100% { opacity: 0; transform: scale(0.3) rotate(0deg); }
+    82% { opacity: var(--o); transform: scale(1) rotate(45deg); }
+  }
+}
