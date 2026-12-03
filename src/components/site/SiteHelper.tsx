@@ -197,7 +197,7 @@ export function SiteHelper() {
             {...dragHandlers}
             title="Drag to move"
             className="flex cursor-grab touch-none select-none items-center gap-2 bg-brand-gradient px-3 py-3 active:cursor-grabbing text-primary-foreground dark:text-magenta-foreground">
-            <img src={brand.logo} alt="" className="h-9 w-9 shrink-0 rounded-full bg-on-pattern object-contain p-0.5" />
+            <img src={brand.logo} alt="" draggable={false} className="h-9 w-9 shrink-0 rounded-full bg-on-pattern object-contain p-0.5" />
             <div className="min-w-0 flex-1">
               <p id={titleId} className="font-display text-base font-extrabold leading-tight">
                 {helper.name}

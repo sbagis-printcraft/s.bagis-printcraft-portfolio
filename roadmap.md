@@ -14,8 +14,8 @@
 - [x] Header scroll progress line
 - [x] Rule-based site helper (answers from site content, quote prefill, phone layout checked)
 - [x] QA pass: footer copyright no longer hidden behind floating buttons on phones
-- [x] 2-column phone footer and compact phone Quote button (checked at 360px)
-- [ ] Movable helper — touch drag checked at 360px; mouse drag, panel drag, persistence and 390px/desktop checks unfinished
-- [ ] Seasonal snow / New Year sparkles — built with date tests; browser check unfinished
+- [x] 2-column phone footer and compact phone Quote button (checked at 360px, 390px and desktop)
+- [x] Movable helper — touch and mouse drag, panel header drag, saved position, reset (checked 360px, 390px, 1280px)
+- [x] Seasonal snow / New Year sparkles — date phases, reduced motion, no clicks blocked, no overflow (browser checked)
 - [ ] Prefilled WhatsApp message — blocked: needs the owner's business WhatsApp number
 - [ ] Owner review of the preview before publishing
